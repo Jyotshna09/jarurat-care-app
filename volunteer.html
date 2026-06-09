@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🤝 Volunteer Registration</h1>
+
+        <a href="index.html" class="nav-btn">
+            Back to Patient Support
+        </a>
+
+        <hr>
+
+        <form id="volunteerForm">
+
+            <input type="text"
+                   id="volName"
+                   placeholder="Enter Full Name"
+                   required>
+
+            <input type="text"
+                   id="volPhone"
+                   placeholder="Enter Phone Number"
+                   required>
+
+            <input type="text"
+                   id="volSkills"
+                   placeholder="Skills (Healthcare, Counseling, Teaching, etc.)"
+                   required>
+
+            <select id="availability" required>
+
+                <option value="">
+                    Select Availability
+                </option>
+
+                <option value="Weekdays">
+                    Weekdays
+                </option>
+
+                <option value="Weekends">
+                    Weekends
+                </option>
+
+                <option value="Anytime">
+                    Anytime
+                </option>
+
+            </select>
+
+            <button type="submit">
+                Register Volunteer
+            </button>
+
+        </form>
+
+        <div id="volunteerResult"></div>
+
+    </div>
+
+    <script src="volunteer.js"></script>
+
+</body>
+
+</html>
